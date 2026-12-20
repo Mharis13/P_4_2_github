@@ -1,3 +1,3 @@
 # Proyecto Intermodular
 
-Descripción breve del proyecto y su objetivo.
+LORE IPSUM LORE IPSUM
